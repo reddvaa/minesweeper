@@ -157,13 +157,6 @@ if __name__ == "__main__":
 
     mines_clicked = copy.deepcopy(mines)
     asterisk = [[0 for x in range(m)] for y in range(n)]
-    '''
-    # now we will print it
-    for x in range(m):
-        for y in range(n):
-            print(mines[y][x], end=', ')
-        print()
-    '''
     my_screen  = tk.Tk()
     my_screen.title("N*N Grid")
     app = GridApp(my_screen, size=n)
