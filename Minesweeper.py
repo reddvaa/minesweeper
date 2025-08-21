@@ -111,7 +111,7 @@ class GridApp:
 
 if __name__ == "__main__":
 
-    Level = input("Choosse a level: Begginer/Intermediate/Advanced/Proffessional (1/2/3/4): ")
+    Level = input("Choose a level: Begginer/Intermediate/Advanced/Proffessional (1/2/3/4): ")
 
     if Level == '1':
         n = 10
